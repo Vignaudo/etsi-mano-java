@@ -7,7 +7,7 @@
 	</parent>
 	<artifactId>remote-ssh</artifactId>
 	<properties>
-		<version.apache.mina>2.12.1</version.apache.mina>
+		<version.apache.mina>2.19.0</version.apache.mina>
 		<version.jsch>0.2.17</version.jsch>
 		<version.eddsa>0.3.0</version.eddsa>
 	</properties>
